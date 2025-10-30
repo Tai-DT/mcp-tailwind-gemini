@@ -20,7 +20,7 @@ import {
   createLayout,
   getComponent,
   createProject
-} from './utils/tool-functions.js';
+} from './utils/tool-functions.ts';
 
 // Import types
 import type {

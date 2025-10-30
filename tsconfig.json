@@ -6,12 +6,14 @@
     "module": "ESNext",
     "target": "ES2022",
     "moduleResolution": "node",
+  "allowImportingTsExtensions": true,
     "types": ["node"],
     "lib": ["ES2022"],
     
     "sourceMap": true,
     "declaration": true,
     "declarationMap": true,
+  "noEmit": true,
     
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,
